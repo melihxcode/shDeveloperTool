@@ -1,5 +1,20 @@
 [
   {
+    "version": "0.1.31",
+    "date": "2026-11-27",
+    "title": "Public Beta — safer updates and responsive content",
+    "changes": [
+      "Public Beta designation added to the application and About page, with current capabilities and format limitations clarified.",
+      "Pinned System.Security.Cryptography.Pkcs to patched version 8.0.2, resolving the audited transitive dependency advisories CVE-2026-84008 and CVE-2026-70162.",
+      "Updates download in the background and wait for Install & restart confirmation. Open editors and active operations can veto restart; the main window cannot start new work while installation is being requested.",
+      "Application shutdown explicitly closes owned tools from deepest child to parent, preserving unsaved-change prompts and active-operation cancellation guards before global shutdown begins.",
+      "Remote catalogs and guides reject insecure redirects and embedded credentials. Independent content sources no longer wait on a shared network lock; content validation runs away from the UI thread.",
+      "Added size limits for restored download/queue state and a per-session single-instance guard to reduce accidental concurrent editing.",
+      "Added dependency vulnerability auditing, redirect/concurrency/shutdown regression tests and clean Windows installer smoke coverage to the release workflow. Beta coverage does not certify every episode, custom server or third-party download.",
+      "Contact submissions no longer follow redirects; endpoint validation rejects embedded credentials, alternate ports and unexpected paths."
+    ]
+  },
+  {
     "version": "0.1.30",
     "date": "2026-11-18",
     "title": "Map Workspace for selected client data",
